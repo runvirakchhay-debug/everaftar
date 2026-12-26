@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#123a32" />
+    <meta
+      name="description"
+      content="Bespoke digital wedding invitations for celebrations anywhere in the world."
+    />
+    <title>everafter — Digital Wedding Invitation Studio</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23a94429'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23f7ecdc' stroke-width='2'/%3E%3Cpath d='M32 32c-6-8-18-8-18 0s12 8 18 0c6-8 18-8 18 0s-12 8-18 0Z' fill='none' stroke='%23f7ecdc' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css?v=2" />
+    <script src="./app.js?v=2" defer></script>
+  </head>
+  <body>
+    <aside class="promo-ribbon" id="promo-ribbon" hidden aria-label="Founding launch promotion">
+      <span class="ribbon-sparkle" aria-hidden="true">✦</span>
+      <span><strong>Founding Launch:</strong> 30% OFF + Free Custom Domain</span>
+      <span class="ribbon-separator">·</span>
+      <span>Code <strong class="ribbon-code">EVER30</strong></span>
+      <span class="ribbon-separator">·</span>
+      <span>7 of 10 slots left</span>
+      <button class="ribbon-close" id="ribbon-close" type="button" aria-label="Dismiss promotion">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </aside>
+
+    <header class="site-header">
+      <a class="header-brand" href="#home" aria-label="Everafter — home">
+        <span class="brand-seal" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 32C26 24 14 24 14 32c0 8 12 8 18 0 6-8 18-8 18 0 0 8-12 8-18 0Z" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M32 13c-2.4-2.9-6.9-1.8-6.9 1.9 0 2.9 4.3 5.4 6.9 7.7 2.6-2.3 6.9-4.8 6.9-7.7 0-3.7-4.5-4.8-6.9-1.9Z" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-type">
+          <span class="brand-word">everafter</span>
+          <span class="brand-tag">Digital Wedding Invitations</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link is-active" href="#studio">Studio</a>
+        <a class="nav-link" href="#demo">Demo</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="#database">Database</a>
+        <a class="nav-link" href="#promos">Promos</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+      </nav>
+      <button class="button button-primary header-cta" type="button" data-open-booking>
+        <span class="btn-label">Book Invite</span>
+        <span class="btn-icon" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>DIGITAL WEDDING INVITATION STUDIO</p>
+          <h1 id="hero-title">Love deserves a<br /><em>beautiful beginning.</em></h1>
+          <p class="hero-description">Bespoke digital wedding invitations for celebrations anywhere in the world. Thoughtfully designed, sealed with love, and ready to share.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-open-booking>
+              <span class="btn-label">Book Your Invite</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <a class="button button-outline" href="#demo">
+              <span class="btn-play" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M6 4.25L11.5 8 6 11.75V4.25Z" fill="currentColor"/></svg>
+              </span>
+              <span class="btn-label">Experience the Demo</span>
+            </a>
+          </div>
+          <p class="hero-note"><span aria-hidden="true">✧</span> Made for your story. Sent with a single link.</p>
+        </div>
+
+        <div class="hero-art-wrap">
+          <div class="envelope-art">
+            <img class="brand-cover-image" src="./assets/everafter-logo.png" alt="Everafter's signature wax seal and digital wedding invitation logo" />
+          </div>
+          <div class="art-caption"><span>01 / THE SIGNATURE SEAL</span><span>EVERAFTER STUDIO</span></div>
+        </div>
+      </section>
+
+      <section class="studio-section section-shell" id="studio" aria-labelledby="studio-title">
+        <div class="center-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>THE STUDIO EXPERIENCE</p>
+          <h2 id="studio-title">From your story <em>to their inbox.</em></h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-index">01 /</span>
+            <h3>Tell us about the two of you</h3>
+            <p>Choose a package and share your wedding date, inspiration, and the details that feel like you.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-index">02 /</span>
+            <h3>Make it yours</h3>
+            <p>Preview your invitation and review the details with the studio before it goes out.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-index">03 /</span>
+            <h3>Send a little magic</h3>
+            <p>Share your invitation with a single link, wherever your guests are.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="demo-section section-shell" id="demo" aria-labelledby="demo-title">
+        <div class="demo-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>THE GUEST EXPERIENCE</p>
+          <h2 id="demo-title">You've got <em>an invitation.</em></h2>
+          <p>Break the wax seal to see what your guests will receive, from the first reveal to the wedding details.</p>
+          <a class="button button-outline" href="#pricing">
+            <span class="btn-label">Explore invitation styles</span>
+            <span class="btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="demo-frame">
+          <div class="demo-envelope" id="demo-envelope">
+            <div class="demo-closed" id="demo-closed">
+              <img class="demo-cover-image" src="./assets/everafter-logo.png" alt="Everafter invitation cover" />
+              <button class="wax-button" id="demo-seal" type="button" aria-label="Break the wax seal to open the invitation" aria-expanded="false">
+                <span class="visually-hidden">Open invitation</span>
+              </button>
+            </div>
+            <div class="demo-invitation" id="demo-invitation" hidden>
+              <p class="demo-invite-kicker">WITH FULL HEARTS</p>
+              <p class="demo-invite-script">Maya <span>&</span> Daniel</p>
+              <p class="demo-invite-copy">invite you to celebrate their wedding</p>
+              <span class="demo-invite-rule"></span>
+              <p class="demo-invite-date">SATURDAY, 18 SEPTEMBER 2027</p>
+              <p class="demo-invite-place">THE GLASSHOUSE · BALI</p>
+              <button class="reseal-button" id="demo-close" type="button">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 11.5L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>Close invitation</span>
+              </button>
+            </div>
+          </div>
+          <button class="demo-break-label" id="demo-open" type="button">
+            <span class="btn-seal-dot" aria-hidden="true">✦</span>
+            <span>Break the Seal to Open</span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="database-section section-shell" id="database" aria-labelledby="database-title">
+        <div class="database-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>EVERY LITTLE DETAIL, IN ONE PLACE</p>
+          <h2 id="database-title">A guest list that feels <em>like you.</em></h2>
+          <p>Keep your people close. Your invitation link can bring together guest names, online RSVPs, and the little notes that make the day personal.</p>
+          <ul class="database-benefits">
+            <li><span>✓</span> See who's coming at a glance</li>
+            <li><span>✓</span> Collect RSVPs in one place</li>
+            <li><span>✓</span> Give every guest a personal welcome</li>
+          </ul>
+          <button class="button button-primary" type="button" data-open-booking>
+            <span class="btn-label">Start your guest list</span>
+            <span class="btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+        </div>
+        <div class="guest-preview" aria-label="Sample wedding guest list preview">
+          <div class="guest-preview-top">
+            <span class="preview-monogram">M <i>&</i> D</span>
+            <span class="preview-label">THE WEDDING OF<br /><strong>MAYA & DANIEL</strong></span>
+            <span class="preview-menu" aria-hidden="true">···</span>
+          </div>
+          <div class="guest-preview-heading">
+            <span>YOUR GUESTS</span><strong>42 <small>/ 60</small></strong>
+          </div>
+          <div class="guest-progress"><span></span></div>
+          <div class="guest-row"><span class="guest-initial">A</span><span><strong>Amelia Hart</strong><small>Family · Bali</small></span><b class="rsvp-confirmed">YES, WITH JOY</b></div>
+          <div class="guest-row"><span class="guest-initial guest-initial-gold">J</span><span><strong>Jules Parker</strong><small>Friends · Jakarta</small></span><b class="rsvp-pending">AWAITING RSVP</b></div>
+          <div class="guest-row"><span class="guest-initial guest-initial-rose">S</span><span><strong>Sofia Reyes</strong><small>Friends · Singapore</small></span><b class="rsvp-confirmed">YES, WITH JOY</b></div>
+          <div class="guest-preview-foot"><span>RESPONSES RECEIVED</span><strong>28 <small>of 42</small></strong></div>
+        </div>
+      </section>
+
+      <section class="pricing-section section-shell" id="pricing" aria-labelledby="pricing-title">
+        <div class="center-heading pricing-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>MADE TO MAKE IT YOURS</p>
+          <h2 id="pricing-title">Find <em>your package.</em></h2>
+          <p>Three ways to make your first impression. All packages include a shareable invitation link.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <span class="price-label">THE ESSENTIALS</span>
+            <h3>Basic</h3>
+            <p class="price-usd">$60</p>
+            <p class="price-local">Rp1,100,000.00</p>
+            <ul>
+              <li>One invitation template</li>
+              <li>Date, time and location map</li>
+              <li>Shareable web link</li>
+            </ul>
+            <button class="price-choose" type="button" data-open-booking data-package="Basic">
+              <span class="btn-label">Choose Basic</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </article>
+          <article class="price-card">
+            <span class="price-label">MORE WAYS TO SHARE</span>
+            <h3>Premium</h3>
+            <p class="price-usd">$100</p>
+            <p class="price-local">Rp1,900,000.00</p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Photo gallery and music</li>
+              <li>Online RSVP</li>
+            </ul>
+            <button class="price-choose" type="button" data-open-booking data-package="Premium">
+              <span class="btn-label">Choose Premium</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </article>
+          <article class="price-card price-card-luxury">
+            <span class="price-label">BESPOKE EXPERIENCE</span>
+            <h3>Luxury</h3>
+            <p class="price-usd">$300</p>
+            <p class="price-local">Rp4,500,000.00</p>
+            <ul>
+              <li>Everything in Premium</li>
+              <li>Custom design and domain name</li>
+              <li>Guest book and personal guest names</li>
+            </ul>
+            <button class="price-choose" type="button" data-open-booking data-package="Luxury">
+              <span class="btn-label">Choose Luxury</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="promos-section section-shell" id="promos" aria-labelledby="promos-title">
+        <div class="promo-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>OFFERS FROM THE STUDIO</p>
+          <h2 id="promos-title">A little <em>something extra.</em></h2>
+          <p>Celebrate the studio launch with our founding offer.</p>
+        </div>
+        <article class="offer-card">
+          <div class="offer-copy">
+            <span class="offer-limit">FOUNDING LAUNCH · 7 OF 10 SLOTS LEFT</span>
+            <h3>30% off + free custom domain</h3>
+            <p>Use <strong>EVER30</strong> when starting your invitation order. The studio will follow up by email to confirm availability.</p>
+          </div>
+          <div class="offer-actions">
+            <button class="button button-outline button-copy" id="copy-promo" type="button">
+              <span class="copy-icon copy-icon-default" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><rect x="5.5" y="5.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span class="copy-icon copy-icon-done" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3.25 8.5l3 3 6.5-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="btn-label">Copy EVER30</span>
+            </button>
+            <button class="button button-primary" type="button" data-open-booking data-promo="EVER30">
+              <span class="btn-label">Claim Offer</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <section class="faq-section section-shell" id="faq" aria-labelledby="faq-title">
+        <div class="center-heading">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>A FEW LITTLE DETAILS</p>
+          <h2 id="faq-title">The things <em>you'd like to know.</em></h2>
+          <p>Answers to common questions about digital invitations and working with the studio.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How do guests receive the invitation?</summary>
+            <p>You'll get a beautiful shareable link to send to your guests by WhatsApp, email, or wherever you like.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I include an online RSVP?</summary>
+            <p>Yes. Online RSVP is included with Premium and Luxury, so guest responses are easy to keep together.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can we use our own domain name?</summary>
+            <p>A custom domain is available with Luxury. Ask the studio about the domain you'd love to use.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I book from outside Indonesia?</summary>
+            <p>Absolutely. Send us an inquiry through the form, wherever you're based.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens when I click Book Invite?</summary>
+            <p>Fill in your details and send the inquiry. We'll receive it and follow up at your email address.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home"><span class="footer-wordmark">everafter</span><span class="footer-tagline">DIGITAL WEDDING INVITATIONS</span></a>
+      <p>Made for your story. Sent with a single link.</p>
+      <img class="footer-contact-card" src="./assets/everafter-contact-card.png" alt="Everafter business card with email and WhatsApp contact details" />
+      <div class="footer-links">
+        <a href="https://wa.me/6285282161162" target="_blank" rel="noopener noreferrer">+6285282161162</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://wa.me/6289531851964" target="_blank" rel="noopener noreferrer">+6289531851964</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:everafter@com">everafter@com</a>
+      </div>
+      <span class="footer-copyright">© <span id="current-year">2026</span> EVERAFTER STUDIO</span>
+    </footer>
+
+    <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title" aria-describedby="booking-description">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close booking form">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <p class="eyebrow">EVERAFTER STUDIO</p>
+      <h2 id="booking-title">Book your invite.</h2>
+      <p class="dialog-description" id="booking-description">Tell us about your celebration and how to reach you. Your inquiry goes directly to the Everafter studio.</p>
+      <form id="booking-form" action="https://formspree.io/f/xjyrjvnq" method="POST">
+        <input type="hidden" name="_subject" value="New Everafter invitation inquiry" />
+        <label for="couple-names">Couple's names</label>
+        <input id="couple-names" name="names" type="text" required maxlength="100" placeholder="e.g. Amelia & Noah" autocomplete="name" />
+        <label for="contact-email">Your email</label>
+        <input id="contact-email" name="email" type="email" required maxlength="254" placeholder="you@example.com" autocomplete="email" />
+        <div class="form-columns">
+          <div class="form-field">
+            <label for="package-select">Package</label>
+            <select id="package-select" name="package" required>
+              <option value="">Select a package</option>
+              <option value="Basic">Basic · $60</option>
+              <option value="Premium">Premium · $100</option>
+              <option value="Luxury">Luxury · $300</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="wedding-date">Wedding date <span>Optional</span></label>
+            <input id="wedding-date" name="date" type="date" />
+          </div>
+        </div>
+        <label for="promo-code">Promo code <span>Optional</span></label>
+        <input id="promo-code" name="promo" type="text" maxlength="24" placeholder="EVER30" />
+        <label for="inquiry-message">Your message</label>
+        <textarea id="inquiry-message" name="message" required maxlength="3000" rows="4" placeholder="Tell us a little about your wedding and what you're looking for."></textarea>
+        <button class="button button-primary dialog-submit" type="submit">
+          <span class="btn-label">Send inquiry</span>
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M6.5 4.5h5v5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
